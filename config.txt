@@ -1,0 +1,86 @@
+# ===== MAZE CONFIGURATION =====
+# Width and height of the maze in cells
+maze_w=40
+maze_h=30
+# Percentage of cells that contain obstacles (walls)
+obstacle_density=0.18
+# Percentage of cells that contain bananas
+banana_density=0.12
+# Maximum number of bananas that can be stacked in a single cell
+max_bananas_per_cell=6
+
+# ===== FAMILY CONFIGURATION =====
+# Total number of primate families in the simulation
+family_count=5
+# Number of female agents per family
+females_per_family=1
+# Number of baby agents per family
+babies_per_family=2
+
+# ===== FEMALE BEHAVIOR =====
+# Number of bananas a female needs to collect to meet her quota
+female_quota=8
+# Maximum energy level for females
+female_energy_max=100
+# Energy threshold below which female enters rest mode
+female_energy_low=25
+# Time in milliseconds a female rests when energy is low
+female_rest_ms=900
+# Time in milliseconds between each step/movement of a female
+female_step_ms=200
+
+# ===== REALISTIC EXPLORATION =====
+# Detection radius for females (how far they can sense bananas and obstacles)
+female_sense_radius=4
+# Cost assigned to unexplored cells in pathfinding algorithm
+astar_unknown_cost=3
+# Energy penalty applied when a female bumps into an obstacle
+female_bump_penalty=8
+
+# ===== MALE BEHAVIOR =====
+# Maximum energy level for males
+male_energy_max=140
+# Energy threshold below which male withdraws from group
+male_energy_low_withdraw=25
+# Time in milliseconds between each male action/decision
+male_tick_ms=600
+
+# ===== FIGHT PROBABILITIES =====
+# Base probability of female engaging in a fight
+female_fight_prob_base=0.05
+# Additional fight probability per banana held by female
+female_fight_prob_per_banana=0.012
+# Base probability of male engaging in a fight
+male_fight_prob_base=0.02
+# Additional fight probability per banana difference
+male_fight_prob_per_banana=0.0022
+
+# ===== BABY BEHAVIOR =====
+# Time in milliseconds between each baby movement
+baby_step_ms=400
+# Maximum number of bananas a baby can steal at once
+baby_steal_max=1
+# Probability that a baby will eat a banana instead of saving it
+baby_eat_prob=0.05
+
+# ===== STOP CONDITIONS =====
+# Simulation ends when this many families have withdrawn (no energy)
+stop_withdrawn_families=5
+# Simulation ends when a family basket reaches this banana count
+stop_family_basket_bananas=160
+# Simulation ends when babies have eaten this many bananas
+stop_baby_eaten_bananas=80
+# Simulation ends after this many seconds of elapsed time
+stop_time_seconds=200
+
+# ===== MISCELLANEOUS SETTINGS =====
+# Seed value for random number generator (for reproducible simulations)
+rng_seed=123456789
+# Width of the HUD display panel in pixels
+hud_width=30.0
+# Size of the visualization marker for male fights
+male_fight_viz_size=1.0
+# Separation distance for male fight visualization elements
+male_fight_viz_sep=4.0
+# Enable debug output messages during simulation
+show_debug=false
